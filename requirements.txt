@@ -1,0 +1,12 @@
+langchain==0.0.354
+langchain-community==0.0.38
+langchain-openai==0.0.8
+chromadb==0.4.22
+streamlit==1.29.0
+python-dotenv==1.0.0
+tiktoken==0.5.2
+pypdf==3.17.4
+beautifulsoup4==4.12.2
+requests==2.31.0
+urllib3==2.1.0
+lxml==4.9.3
